@@ -1,6 +1,6 @@
 {
   "name": "loco-cli",
-  "version": "3.5.2",
+  "version": "4.0.0",
   "description": "CLI tool for syncing assets from and to Loco",
   "license": "MIT",
   "homepage": "https://loco-cli.robrecht.me",
